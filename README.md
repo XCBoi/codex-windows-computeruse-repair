@@ -1,8 +1,12 @@
 # Codex Windows Computer Use Repair
 
+[English](./README.md) | [简体中文](./README.zh-CN.md)
+
 Lightweight repair workflow for a real Codex Desktop on Windows update failure where Browser, Chrome, or Computer Use becomes unavailable after an app update.
 
 This project is intentionally narrow. It does not patch MSIX packages, edit ASAR files, modify WindowsApps, or enable Fast Mode. The verified failure fixed here was caused by runtime/config state loss after update, especially a missing `node_repl` MCP configuration.
+
+For the Chinese version of this guide, see [README.zh-CN.md](./README.zh-CN.md).
 
 ## Symptoms
 
@@ -73,6 +77,8 @@ Expected:
 - Browser and Computer Use settings/runtime are usable after restart
 
 Important nuance: on current Windows builds, `codex plugin list` can still show `computer-use@openai-bundled` as `not installed` while the Computer Use runtime and settings UI are usable. Treat actual settings/runtime usability as the deciding signal.
+
+Detailed repair notes are available in [docs/REPAIR_NOTES.md](./docs/REPAIR_NOTES.md) and [docs/REPAIR_NOTES.zh-CN.md](./docs/REPAIR_NOTES.zh-CN.md).
 
 ## When Not To Use This
 

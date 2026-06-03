@@ -1,5 +1,7 @@
 # Repair Notes
 
+[English](./REPAIR_NOTES.md) | [简体中文](./REPAIR_NOTES.zh-CN.md)
+
 This note records the actual repair that fixed the Windows Codex update issue on 2026-06-04.
 
 ## Symptom
