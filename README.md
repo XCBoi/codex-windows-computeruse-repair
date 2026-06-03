@@ -90,14 +90,14 @@ For Browser/Computer Use `plugin unavailable` after update, run this runtime rep
 
 ```text
 .
-├── agents/
-│   └── openai.yaml
-├── docs/
-│   └── REPAIR_NOTES.md
-├── scripts/
-│   └── repair-codex-windows-runtime.ps1
-├── SKILL.md
-└── README.md
+|-- agents/
+|   `-- openai.yaml
+|-- docs/
+|   `-- REPAIR_NOTES.md
+|-- scripts/
+|   `-- repair-codex-windows-runtime.ps1
+|-- SKILL.md
+`-- README.md
 ```
 
 ## License
