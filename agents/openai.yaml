@@ -1,0 +1,5 @@
+name: Codex Windows Computer Use Repair
+description: Repair Windows Codex Desktop runtime/config failures that make Browser, Chrome, or Computer Use appear unavailable after app updates.
+version: 0.1.0
+skills:
+  - SKILL.md

@@ -1,0 +1,12 @@
+# Local diagnostics
+*.log
+*.tmp
+
+# PowerShell/editor noise
+*.ps1xml
+.vscode/
+.idea/
+
+# Codex local state
+.codex/
+backups/
